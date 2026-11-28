@@ -111,9 +111,28 @@ A cooking app connecting **home chefs** with people looking for home-cooked and 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=omarabbass-03&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarabbass-03&layout=compact&hide_border=true" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
+
+---
+
+## 🔄 Recently Updated Repositories
+
+<!-- RECENT_REPOS:START -->
+- **[portfolio](https://github.com/omarabbass-03/portfolio)** — Personal portfolio built with React, TypeScript and Vite  
+  <sub>`TypeScript` · updated 28 Nov 2026</sub>
+- **[vero-demo](https://github.com/omarabbass-03/vero-demo)**  
+  <sub>`TypeScript` · updated 28 Nov 2026</sub>
+- **[Movies](https://github.com/omarabbass-03/Movies)** — Simple movies website  
+  <sub>`JavaScript` · updated 19 Nov 2026</sub>
+- **[Echo](https://github.com/omarabbass-03/Echo)** — Echo Website Template  
+  <sub>`HTML` · updated 12 Oct 2024</sub>
+- **[Employees-MS](https://github.com/omarabbass-03/Employees-MS)** — Simple Employees Management System using PHP  
+  <sub>`PHP` · updated 11 Oct 2024</sub>
+<!-- RECENT_REPOS:END -->
+
+<sub>Auto-updated every 12 hours by a GitHub Action.</sub>
 
 ---
 
