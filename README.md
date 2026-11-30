@@ -4,7 +4,7 @@
 
 Based in Łódź, Poland.
 
-[Portfolio](https://omarabbass.vercel.app) · [LinkedIn](https://linkedin.com/in/omar-abbass-77b813226) · [Email](mailto\:abbass.omar@outlook.com)
+[Portfolio](https://omarabbass.vercel.app) · [LinkedIn](https://linkedin.com/in/omar-abbass-77b813226) · [Email](mailto:abbass.omar@outlook.com)
 
 ---
 
@@ -18,6 +18,6 @@ I'm passionate about learning, building useful things, and getting better with e
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Always building. Always learning.\</sub>
-\</p>
+<p align="center">
+  <sub>Always building. Always learning.</sub>
+</p>
